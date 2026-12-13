@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "ChromatoLab: offline peak integration for LC-MS SIM injection series"
-version: "0.9.0-beta.4"
+version: "0.9.0-beta.5"
 authors:
   - family-names: "Zhavoronok"
     given-names: "Mark Filipp"

@@ -47,6 +47,8 @@ async function openPage(options = {}) {
     Option: class { constructor(text, value) { this.textContent = text; this.value = value; } },
     confirm: () => { state.asked++; return state.confirm; },
     Blob, URL: {createObjectURL(b) { state.blob = b; return "blob:test"; }}, setTimeout(fn) { state.timers.push(fn); }, clearTimeout() {},
+    // Existing UI tests assert Russian labels. Pass navigator: undefined to simulate an absent browser API.
+    ...(Object.hasOwn(options, "navigator") ? (options.navigator ? {navigator: options.navigator} : {}) : {navigator: {language: "ru-RU"}}),
     ...(options.storage ? {localStorage: options.storage} : {})});
   if (options.level) el("baseMode").value = "level";
   scripts.slice(1).forEach(s => vm.runInContext(s, context));

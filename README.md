@@ -4,7 +4,7 @@ ChromatoLab integrates peaks in LC–MS SIM chromatograms. It is a single, offli
 is made for one common laboratory situation: many manual injections at a regular interval recorded in one file (for
 example, a reaction followed over time), where every injection has to be integrated on every m/z channel.
 
-> **Status: beta candidate, v0.9.0-beta.4.** The algorithms place windows and boundaries automatically, but every
+> **Status: public beta, v0.9.0-beta.5.** The algorithms place windows and boundaries automatically, but every
 > automatic window is a draft that the user must review. Validation so far uses synthetic chromatograms with known
 > areas. There is no independent validation on real data, so no accuracy is claimed for real peaks. Read
 > [docs/METHODS.md](docs/METHODS.md) before using the numbers.
@@ -12,8 +12,8 @@ example, a reaction followed over time), where every injection has to be integra
 > Research use only. No clinical or diagnostic claims. Beta software: check every result by hand.
 > Running the HTML requires no account, subscription, paid service or installation.
 
-**Try it:** [online demo](https://markfilippzhavoronok.github.io/chromatolab/) (GitHub Pages) ·
-[offline download](https://github.com/MarkFilippZhavoronok/chromatolab/releases/tag/v0.9.0-beta.4) (one HTML file
+**Try it:** [open ChromatoLab](https://markfilippzhavoronok.github.io/chromatolab/) and select **Open example** for synthetic data ·
+[offline download](https://github.com/MarkFilippZhavoronok/chromatolab/releases/tag/v0.9.0-beta.5) (one HTML file
 and a ZIP of the repository with SHA-256 checksums). The online page also works only locally: the files you open are
 processed in your browser and are never uploaded.
 
@@ -53,9 +53,10 @@ processed in your browser and are never uploaded.
 ## Quick start
 
 1. Open the [online page](https://markfilippzhavoronok.github.io/chromatolab/), or download `ChromatoLab.html` from
-   the [release](https://github.com/MarkFilippZhavoronok/chromatolab/releases/tag/v0.9.0-beta.4) and open it in a
+   the [release](https://github.com/MarkFilippZhavoronok/chromatolab/releases/tag/v0.9.0-beta.5) and open it in a
    current desktop browser. Both work offline once loaded; your files are processed only on your computer.
-2. Choose the interface language at the top right (RU / EN / DE).
+2. On first launch the app uses the first supported browser language (EN, DE or RU), or English if none matches.
+   Change it at the top right. A saved choice takes priority when browser storage is available.
 3. Select **Open example** to try [the synthetic series](example/example_series_S-1_S-2.CDF) offline.
    It has 29 positions with a gap at position 15. Automatic processing produces 140 draft windows across five
    channels. For your own data, drop one or more SIM CDF files onto a fresh page or use **Choose CDF files**.
@@ -91,7 +92,7 @@ These are the main limitations. The full list is in [docs/METHODS.md](docs/METHO
   pauses are not detected as one series.
 - **Translation.** English and German are partial (see above). Code comments and check reports are in English;
   Russian remains in interface strings, translation dictionaries and localization tests, where it is the source text.
-- **Browsers.** The candidate was exercised in Safari on macOS and opened in Chrome on macOS from a local web server.
+- **Browsers.** The beta.4 candidate was exercised in Safari on macOS and opened in Chrome on macOS from a local web server.
   The release checks on 2026-12-13 opened the final page with the example in headless Chromium on Linux (from a file
   and over HTTP).
   Firefox, Edge and Windows have not been tested. For coverage and remaining gaps see [docs/TESTING.md](docs/TESTING.md).
@@ -119,7 +120,7 @@ Requirements:
   were not tested.
 
 ```sh
-python3 -B app/chromatolab.py -o ChromatoLab.html --date 2026-12-13   # same sources and date → identical file
+python3 -B app/chromatolab.py -o ChromatoLab.html --date 2026-12-14   # same sources and date → identical file
 python3 -B -m unittest discover -s tests                               # includes a check that ChromatoLab.html is this build
 node --test tests/test_*.js                                            # the JS tests run the built page
 python3 -B tests/example_series.py                                     # regenerates the example (byte for byte with NumPy 2.4)
@@ -135,7 +136,7 @@ If you use ChromatoLab, please cite the software version you used; see [CITATION
 as “Cite this repository”). There is no DOI or peer-reviewed paper for this beta yet.
 
 > Zhavoronok, M. F. (2026). *ChromatoLab: offline peak integration for LC-MS SIM injection series* (Version
-> 0.9.0-beta.4) [Computer software]. https://github.com/MarkFilippZhavoronok/chromatolab
+> 0.9.0-beta.5) [Computer software]. https://github.com/MarkFilippZhavoronok/chromatolab
 
 ## How it was made
 

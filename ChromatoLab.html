@@ -235,7 +235,7 @@ dialog.tool-window{width:min(1360px,96vw);padding:0 20px 20px;color:var(--ink);b
 @media(max-width:900px){.feedback{position:static;max-height:none}}
 
 </style></head>
-<body><header><span class="brand"><svg aria-hidden="true" viewBox="0 0 38 32" width="36" height="32"><path d="M1 26H5C9 26 9 15 11 15S13 26 16 26C19 26 19 4 22 4S25 26 28 26C30 26 31 19 33 19S34 26 37 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>ChromatoLab</span><span class="header-side"><span class="header-note" title="Версия, дата сборки страницы и её отпечаток: по ним видно, одинаковые ли версии у разных людей">LC–MS / SIM · v0.9.0-beta.4 · сборка 13.12.2026 · 57aca4</span><span id="langNote" class="lang-note" hidden title="В сложных сообщениях могут остаться русские фрагменты. Метки из старых файлов сохраняются как есть.">Перевод неполный</span><select id="uiLang" class="ui-lang" translate="no" title="Язык интерфейса · Interface language · Sprache der Oberfläche" aria-label="Язык интерфейса · Interface language · Sprache der Oberfläche"><option value="ru">RU</option><option value="en">EN</option><option value="de">DE</option></select></span></header>
+<body><header><span class="brand"><svg aria-hidden="true" viewBox="0 0 38 32" width="36" height="32"><path d="M1 26H5C9 26 9 15 11 15S13 26 16 26C19 26 19 4 22 4S25 26 28 26C30 26 31 19 33 19S34 26 37 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>ChromatoLab</span><span class="header-side"><span class="header-note" title="Версия, дата сборки страницы и её отпечаток: по ним видно, одинаковые ли версии у разных людей">LC–MS / SIM · v0.9.0-beta.5 · сборка 14.12.2026 · 86150b</span><span id="langNote" class="lang-note" hidden title="В сложных сообщениях могут остаться русские фрагменты. Метки из старых файлов сохраняются как есть.">Перевод неполный</span><select id="uiLang" class="ui-lang" translate="no" title="Язык интерфейса · Interface language · Sprache der Oberfläche" aria-label="Язык интерфейса · Interface language · Sprache der Oberfläche"><option value="ru">RU</option><option value="en">EN</option><option value="de">DE</option></select></span></header>
 <main><div class="heading" id="actions" hidden><h1>Интеграция пиков</h1>
 <div class="row"><button id="helpToggle" aria-controls="guide" aria-expanded="false">Как работать</button><button id="addCDF" class="primary">Открыть CDF</button><input id="cdfFiles" type="file" accept=".cdf,.CDF,.nc" multiple hidden><button id="save">Скачать разметку</button><button id="load">Открыть разметку</button><input id="file" type="file" accept=".json,application/json" hidden><button title="Площадь в единицах сигнала × с. Если единица не задана, ед. означает условные единицы." id="csv">Экспорт CSV</button></div></div>
 <div class="feedback"><div id="importStatus" role="status" hidden></div><p id="notice" role="status"></p></div>
@@ -670,7 +670,11 @@ const I18n = (() => {
     try { saved = localStorage.getItem(STORE); } catch (error) { saved = null; }
     const picker = document.getElementById("uiLang");
     if (picker) picker.onchange = () => set(picker.value);
-    set(LANGS.includes(saved) ? saved : "ru");
+    const nav = typeof navigator === "undefined" ? {} : navigator;
+    const preferred = (nav.languages?.length ? nav.languages : [nav.language])
+      .map(code => String(code).toLowerCase().split("-")[0])
+      .find(code => LANGS.includes(code));
+    set(LANGS.includes(saved) ? saved : (preferred || "en"));
   }
 
   return {add, lookup, t, protect, cell, unit, customUnit, canonical, onChange, apply, set, start, norm, get lang() { return lang; }, get size() { return exact.size + patterns.length; },

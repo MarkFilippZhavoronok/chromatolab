@@ -1,4 +1,18 @@
-# Testing record — 0.9.0-beta.4
+# Testing record — 0.9.0-beta.5
+
+## Language selection and regression checks (2026-12-14)
+
+On macOS with Python 3.14, NumPy 2.4.6, SciPy 1.17.1 and Node.js 24.22.3, the final run passed all 10
+Python tests and 109 JavaScript tests with no skips. The first Python run skipped three Node comparisons
+until the Node executable was supplied via the NODE environment variable.
+
+The page harness tested en-GB, de-DE, ru-RU, unsupported and missing locales, an empty language list,
+a later supported language, valid and invalid saved values, and blocked storage. Existing tests that
+assert Russian labels use a Russian browser locale. Two builds dated 2026-12-14 were byte-identical.
+On the synthetic example, window boundaries, integrated areas and attention flags matched beta.4
+for all 140 windows across five channels. These checks do not establish accuracy on laboratory data.
+
+## Historical record for 0.9.0-beta.4
 
 Prepared 2026-12-13 on macOS (Apple silicon) with Python 3.14 and Node.js 24.
 
@@ -96,7 +110,7 @@ Node.js 22, headless Chromium (Playwright).
 
 Prepared 2026-12-10. This file records what was actually checked for this version and what was not.
 
-## Environment
+## Historical beta.1 environment
 
 | | Version |
 |---|---|
@@ -144,7 +158,7 @@ as a local file (`file://`). Each run started with an empty browser profile.
 
 No JavaScript errors or console errors were recorded in these runs.
 
-## Not tested
+## Not tested in the historical beta.1 run
 
 - **Browsers:** Safari, Firefox, Edge, Chromium-based browsers other than Chrome, older Chrome versions.
 - **Systems:** Windows, Linux, iOS, Android; tablets and phones; screens other than 1280 × 900 in the scenarios above.

@@ -278,7 +278,11 @@ const I18n = (() => {
     try { saved = localStorage.getItem(STORE); } catch (error) { saved = null; }
     const picker = document.getElementById("uiLang");
     if (picker) picker.onchange = () => set(picker.value);
-    set(LANGS.includes(saved) ? saved : "ru");
+    const nav = typeof navigator === "undefined" ? {} : navigator;
+    const preferred = (nav.languages?.length ? nav.languages : [nav.language])
+      .map(code => String(code).toLowerCase().split("-")[0])
+      .find(code => LANGS.includes(code));
+    set(LANGS.includes(saved) ? saved : (preferred || "en"));
   }
 
   return {add, lookup, t, protect, cell, unit, customUnit, canonical, onChange, apply, set, start, norm, get lang() { return lang; }, get size() { return exact.size + patterns.length; },

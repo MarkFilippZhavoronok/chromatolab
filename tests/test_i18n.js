@@ -191,16 +191,29 @@ test("Translating page nodes and going back to Russian: surrounding spaces, tran
   assert.equal(i18n.lang, "ru");
 });
 
-test("Page: language switch in the header, Russian by default; a saved language without a browser DOM does not break opening", async () => {
-  const page = await openPage();
-  assert.equal(page.js("I18n.lang"), "ru");
-  assert.equal(typeof page.el("uiLang").onchange, "function");
-  assert.equal(page.el("uiLang").value, "ru");
-  const saved = {getItem: key => key === "chromatolab-lang" ? "de" : null, setItem() {}, removeItem() {}};
-  const german = await openPage({storage: saved});
-  assert.equal(german.js("I18n.lang"), "de");
-  assert.equal(german.el("uiLang").value, "de");
-});
+const blocked = {getItem() { throw Error("blocked"); }, setItem() { throw Error("blocked"); }};
+for (const [label, navigator, saved, expected] of [
+  ["English", {languages: ["en-GB"]}, null, "en"],
+  ["German", {languages: ["de-DE"]}, null, "de"],
+  ["Russian", {language: "ru-RU"}, null, "ru"],
+  ["unsupported", {languages: ["fr-FR"]}, null, "en"],
+  ["no navigator", undefined, null, "en"],
+  ["saved choice", {language: "en-GB"}, "de", "de"],
+  ["invalid saved value", {language: "de-DE"}, "xx", "de"],
+  ["blocked storage", {language: "de-DE"}, blocked, "de"],
+  ["first supported", {languages: ["pl-PL", "DE-at", "ru-RU"]}, null, "de"],
+  ["empty list", {languages: [], language: "ru-RU"}, null, "ru"]
+]) {
+  test("Page language: " + label, async () => {
+    const storage = saved === blocked ? blocked : {
+      getItem: key => key === "chromatolab-lang" ? saved : null, setItem() {}, removeItem() {}
+    };
+    const page = await openPage({navigator, storage});
+    assert.equal(page.js("I18n.lang"), expected);
+    assert.equal(typeof page.el("uiLang").onchange, "function");
+    assert.equal(page.el("uiLang").value, expected);
+  });
+}
 
 // Message templates: optional parts, lists, nested translation, numbers in English.
 test("Message templates: optional parts [ … ], lists, nested strings, numbers with a decimal point in English", () => {

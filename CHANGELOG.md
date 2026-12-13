@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0-beta.5 — 2026-12-14
+
+- First launch uses the first supported browser language (English, German or Russian), with English as the fallback.
+  A valid saved preference takes priority. Language selection still works when browser storage is blocked.
+- Added language regression tests and clarified how to open the synthetic example. Analysis methods are unchanged.
+
 ## 0.9.0-beta.4 — first public beta
 
 - Release metadata: MIT license, completed CITATION.cff (with ORCID), README with online demo, offline download,

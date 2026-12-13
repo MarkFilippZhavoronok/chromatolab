@@ -10,7 +10,7 @@ from pathlib import Path
 
 # Release version, shown in the page header. A build without CDF needs only the Python standard library;
 # NumPy and SciPy are needed only to read CDF (embedding recordings in the page, import tests).
-VERSION = "0.9.0-beta.4"
+VERSION = "0.9.0-beta.5"
 
 
 def label(value):
