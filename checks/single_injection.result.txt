@@ -1,0 +1,14 @@
+CHECK OF THE "ONE INJECTION PER FILE" MODE · 2026-12-13
+
+1. False series in HPLC records without a series (detectBest; without the rule: any grid of ≥ 3 peaks)
+   3–10 peaks: grid without the rule 95 of 500, series by the rule 0 of 500
+   10–25 peaks: grid without the rule 395 of 500, series by the rule 0 of 500
+   25–45 peaks: grid without the rule 493 of 500, series by the rule 0 of 500
+
+2. Peak search on synthetic data (300 records × 2 sets, 1–8 peaks, noise 20, baseline drift and wave, half with a tail)
+   set 5: found 688 of 718 noticeable resolved peaks, false peaks 0; area error (straight line through the limits) 5 % / median / 95 %: -8.6 % / -0.1 % / 6.5 %
+   set 77: found 709 of 742 noticeable resolved peaks, false peaks 0; area error (straight line through the limits) 5 % / median / 95 %: -7.0 % / -0.1 % / 6.0 %
+   Missed peaks are mostly below 0.5 % of the highest peak of the record (the "fraction of the highest" threshold).
+
+Conclusion: the series rule removes false series; peak search finds noticeable resolved peaks without false peaks and without bias
+in area on synthetic data. These are drafts: the user checks the limits.

@@ -1,0 +1,34 @@
+1. Depth of the minimum of a 5-scan mean of white noise over L positions, in σ of the mean (simulation versus table)
+  L     5  simulation 0.701  table 0.702
+  L    10  simulation 1.123  table 1.121
+  L    20  simulation 1.519  table 1.521
+  L    45  simulation 1.938  table 1.939
+  L    90  simulation 2.252  table 2.258
+  L   180  simulation 2.545  table 2.540
+  L   360  simulation 2.788  table 2.798
+  L  1200  simulation 3.194  table 3.200
+  Largest difference 0.010 σ of the mean (statistical uncertainty of the simulation ~0.003).
+
+2. Channel noise: true ("single-scan noise" for 5-scan means) / current (background stretches) / earlier estimate (first differences of the whole signal)
+  sparse peaks, white noise                  true   50.0  current    49.7 (-1 %)     earlier        83.2
+  sparse peaks, AR φ 0.5                     true   74.6  current    67.6 (-9 %)     earlier        60.6
+  sparse peaks, AR φ 0.8                     true   95.2  current    60.3 (-37 %)    earlier        39.8
+  small peak and large tailing peak τ 8 s    true   50.0  current    46.3 (-7 %)     earlier       590.9
+  same, AR φ 0.7                             true   87.7  current    66.0 (-25 %)    earlier       571.1
+  peak and neighbor 20 s away                true   50.0  current    47.7 (-5 %)     earlier      2492.2
+  frequent wide peaks (every 30 s, σ 5 s)    true   50.0  current    46.8 (-6 %)     earlier      1075.0
+  step 0.5 s, AR φ 0.6                       true   80.9  current    66.7 (-18 %)    earlier        53.2
+  step 0.2 s, white, two peaks per injection true   50.0  current    51.4 (+3 %)     earlier       143.9
+  no peaks, white                            true   50.0  current    50.5 (+1 %)     earlier        50.6
+  no peaks, AR φ 0.8                         true   95.2  current    60.0 (-37 %)    earlier        22.6
+
+3. Background level and peak area ("background level" baseline, window ±12 s, 20 series × 28 windows; σ₅ is σ of the 5-scan mean)
+  white, sparse peaks                            level -0.05 σ₅   area +0.8 % ± 9.5
+  AR φ 0,5                                       level -0.16 σ₅   area +3.5 % ± 15.6
+  AR φ 0,8                                       level -0.52 σ₅   area +14.3 % ± 22.8
+  white, neighbor 20 s away                      level +0.31 σ₅   area +0.2 % ± 10.3
+  AR φ 0.8, neighbor 20 s away                   level -0.00 σ₅   area +4.9 % ± 19.0
+  white, step 0.5 s                              level -0.08 σ₅   area +1.1 % ± 8.1
+  white, height 30σ                              level -0.07 σ₅   area +0.3 % ± 3.2
+  white, height 5σ                               level -0.04 σ₅   area +1.2 % ± 18.7
+  white, height 5σ, small peak (18 %) 30 s away  level +0.36 σ₅   area -10.1 % ± 19.2

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ChromatoLab: offline peak integration for LC-MS SIM injection series"
+version: "0.9.0-beta.4"
+authors:
+  - family-names: "Zhavoronok"
+    given-names: "Mark Filipp"
+    orcid: "https://orcid.org/0000-0002-6480-4302"
+license: MIT
+repository-code: "https://github.com/MarkFilippZhavoronok/chromatolab"
+url: "https://markfilippzhavoronok.github.io/chromatolab/"
+abstract: >-
+  ChromatoLab is a single offline HTML page for integrating peaks in LC-MS SIM chromatograms (ANDI/AIA NetCDF).
+  It detects regular series of manual injections in one recording, proposes integration windows and boundaries on
+  every m/z channel, flags windows that need review, and computes areas, kinetics and calibrated concentrations.
+  Beta software: automatic results are drafts that require user review; validation is on synthetic data.
+keywords:
+  - LC-MS
+  - selected ion monitoring
+  - chromatography
+  - peak integration
+  - kinetics
+  - NetCDF

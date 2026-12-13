@@ -1,0 +1,2209 @@
+{
+ "file": "example_series_S-1_S-2.CDF",
+ "seed": 20261209,
+ "period": 60.0,
+ "first_injection": 180.0,
+ "k_per_min": 0.2,
+ "positions": [
+  {
+   "position": 1,
+   "sample": "S-1",
+   "minutes": 0.0,
+   "injection": 180.99608906080695,
+   "volume": 0.9986243050153406
+  },
+  {
+   "position": 2,
+   "sample": "S-1",
+   "minutes": 1.0,
+   "injection": 239.40226088347137,
+   "volume": 1.0120562362573275
+  },
+  {
+   "position": 3,
+   "sample": "S-1",
+   "minutes": 2.0,
+   "injection": 299.40248384499336,
+   "volume": 1.0036294170516769
+  },
+  {
+   "position": 4,
+   "sample": "S-1",
+   "minutes": 3.0,
+   "injection": 358.9798318842745,
+   "volume": 1.0033177102818067
+  },
+  {
+   "position": 5,
+   "sample": "S-1",
+   "minutes": 4.0,
+   "injection": 420.7558255732425,
+   "volume": 1.0018779303438734
+  },
+  {
+   "position": 6,
+   "sample": "S-1",
+   "minutes": 5.0,
+   "injection": 481.3948718741191,
+   "volume": 0.9976898617744572
+  },
+  {
+   "position": 7,
+   "sample": "S-1",
+   "minutes": 6.0,
+   "injection": 539.4418259829307,
+   "volume": 0.9931040905704749
+  },
+  {
+   "position": 8,
+   "sample": "S-1",
+   "minutes": 7.0,
+   "injection": 598.10761309202,
+   "volume": 0.9883607073349694
+  },
+  {
+   "position": 9,
+   "sample": "S-1",
+   "minutes": 8.0,
+   "injection": 658.8962838958544,
+   "volume": 1.0011176629840721
+  },
+  {
+   "position": 10,
+   "sample": "S-1",
+   "minutes": 9.0,
+   "injection": 720.8823566349014,
+   "volume": 1.0001551970721663
+  },
+  {
+   "position": 11,
+   "sample": "S-1",
+   "minutes": 10.0,
+   "injection": 780.945264025324,
+   "volume": 0.9921241516060972
+  },
+  {
+   "position": 12,
+   "sample": "S-1",
+   "minutes": 11.0,
+   "injection": 841.8034471836736,
+   "volume": 0.997949455042205
+  },
+  {
+   "position": 13,
+   "sample": "S-1",
+   "minutes": 12.0,
+   "injection": 901.0976573265037,
+   "volume": 1.01807218597777
+  },
+  {
+   "position": 14,
+   "sample": "S-1",
+   "minutes": 13.0,
+   "injection": 959.2482732356298,
+   "volume": 0.9968078136867422
+  },
+  {
+   "position": 15,
+   "sample": null
+  },
+  {
+   "position": 16,
+   "sample": "S-2",
+   "minutes": 0.0,
+   "injection": 1081.9780322635418,
+   "volume": 0.9905171967429477
+  },
+  {
+   "position": 17,
+   "sample": "S-2",
+   "minutes": 1.0,
+   "injection": 1139.3649786470364,
+   "volume": 0.9916125874510355
+  },
+  {
+   "position": 18,
+   "sample": "S-2",
+   "minutes": 2.0,
+   "injection": 1199.9122978235084,
+   "volume": 1.0007508258978397
+  },
+  {
+   "position": 19,
+   "sample": "S-2",
+   "minutes": 3.0,
+   "injection": 1260.6293111945783,
+   "volume": 1.0180192334549245
+  },
+  {
+   "position": 20,
+   "sample": "S-2",
+   "minutes": 4.0,
+   "injection": 1319.0746248242579,
+   "volume": 0.9931808859489148
+  },
+  {
+   "position": 21,
+   "sample": "S-2",
+   "minutes": 5.0,
+   "injection": 1379.7566156921118,
+   "volume": 1.017710186823678
+  },
+  {
+   "position": 22,
+   "sample": "S-2",
+   "minutes": 6.0,
+   "injection": 1439.3500470629112,
+   "volume": 0.9950274231000108
+  },
+  {
+   "position": 23,
+   "sample": "S-2",
+   "minutes": 7.0,
+   "injection": 1499.7201990561653,
+   "volume": 0.9883329522465006
+  },
+  {
+   "position": 24,
+   "sample": "S-2",
+   "minutes": 8.0,
+   "injection": 1558.6243210563505,
+   "volume": 1.0028186135324788
+  },
+  {
+   "position": 25,
+   "sample": "S-2",
+   "minutes": 9.0,
+   "injection": 1619.7924136556637,
+   "volume": 1.006139089256765
+  },
+  {
+   "position": 26,
+   "sample": "S-2",
+   "minutes": 10.0,
+   "injection": 1679.4534239120928,
+   "volume": 1.0013350497878966
+  },
+  {
+   "position": 27,
+   "sample": "S-2",
+   "minutes": 11.0,
+   "injection": 1741.611633232636,
+   "volume": 1.0062631584698585
+  },
+  {
+   "position": 28,
+   "sample": "S-2",
+   "minutes": 12.0,
+   "injection": 1799.6285441076093,
+   "volume": 0.998750892279379
+  },
+  {
+   "position": 29,
+   "sample": "S-2",
+   "minutes": 13.0,
+   "injection": 1861.766173768609,
+   "volume": 1.0002172463812085
+  }
+ ],
+ "omit": [
+  15
+ ],
+ "channels": {
+  "130.0": {
+   "role": "внутренний стандарт",
+   "noise": 40,
+   "peaks": [
+    {
+     "position": 1,
+     "name": "стандарт",
+     "area": 5991745.830092044,
+     "apex": 210.0,
+     "interference": false,
+     "mu": 208.99608906080695,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 2,
+     "name": "стандарт",
+     "area": 6072337.417543965,
+     "apex": 269.0,
+     "interference": false,
+     "mu": 267.4022608834714,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 3,
+     "name": "стандарт",
+     "area": 6021776.502310061,
+     "apex": 329.0,
+     "interference": false,
+     "mu": 327.40248384499336,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 4,
+     "name": "стандарт",
+     "area": 6019906.26169084,
+     "apex": 388.0,
+     "interference": false,
+     "mu": 386.9798318842745,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 5,
+     "name": "стандарт",
+     "area": 6011267.58206324,
+     "apex": 450.0,
+     "interference": false,
+     "mu": 448.7558255732425,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 6,
+     "name": "стандарт",
+     "area": 5986139.170646743,
+     "apex": 511.0,
+     "interference": false,
+     "mu": 509.3948718741191,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 7,
+     "name": "стандарт",
+     "area": 5958624.543422849,
+     "apex": 569.0,
+     "interference": false,
+     "mu": 567.4418259829307,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 8,
+     "name": "стандарт",
+     "area": 5930164.244009816,
+     "apex": 627.0,
+     "interference": false,
+     "mu": 626.10761309202,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 9,
+     "name": "стандарт",
+     "area": 6006705.977904432,
+     "apex": 688.0,
+     "interference": false,
+     "mu": 686.8962838958544,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 10,
+     "name": "стандарт",
+     "area": 6000931.182432998,
+     "apex": 750.0,
+     "interference": false,
+     "mu": 748.8823566349014,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 11,
+     "name": "стандарт",
+     "area": 5952744.909636583,
+     "apex": 810.0,
+     "interference": false,
+     "mu": 808.945264025324,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 12,
+     "name": "стандарт",
+     "area": 5987696.73025323,
+     "apex": 871.0,
+     "interference": false,
+     "mu": 869.8034471836736,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 13,
+     "name": "стандарт",
+     "area": 6108433.11586662,
+     "apex": 930.0,
+     "interference": false,
+     "mu": 929.0976573265037,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 14,
+     "name": "стандарт",
+     "area": 5980846.882120453,
+     "apex": 989.0,
+     "interference": false,
+     "mu": 987.2482732356298,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 16,
+     "name": "стандарт",
+     "area": 5943103.180457686,
+     "apex": 1111.0,
+     "interference": false,
+     "mu": 1109.9780322635418,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 17,
+     "name": "стандарт",
+     "area": 5949675.524706213,
+     "apex": 1169.0,
+     "interference": false,
+     "mu": 1167.3649786470364,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 18,
+     "name": "стандарт",
+     "area": 6004504.955387038,
+     "apex": 1229.0,
+     "interference": false,
+     "mu": 1227.9122978235084,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 19,
+     "name": "стандарт",
+     "area": 6108115.400729547,
+     "apex": 1290.0,
+     "interference": false,
+     "mu": 1288.6293111945783,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 20,
+     "name": "стандарт",
+     "area": 5959085.315693489,
+     "apex": 1348.0,
+     "interference": false,
+     "mu": 1347.0746248242579,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 21,
+     "name": "стандарт",
+     "area": 6106261.120942068,
+     "apex": 1409.0,
+     "interference": false,
+     "mu": 1407.7566156921118,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 22,
+     "name": "стандарт",
+     "area": 5970164.538600065,
+     "apex": 1469.0,
+     "interference": false,
+     "mu": 1467.3500470629112,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 23,
+     "name": "стандарт",
+     "area": 5929997.713479004,
+     "apex": 1529.0,
+     "interference": false,
+     "mu": 1527.7201990561653,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 24,
+     "name": "стандарт",
+     "area": 6016911.681194873,
+     "apex": 1588.0,
+     "interference": false,
+     "mu": 1586.6243210563505,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 25,
+     "name": "стандарт",
+     "area": 6036834.53554059,
+     "apex": 1649.0,
+     "interference": false,
+     "mu": 1647.7924136556637,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 26,
+     "name": "стандарт",
+     "area": 6008010.298727379,
+     "apex": 1709.0,
+     "interference": false,
+     "mu": 1707.4534239120928,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 27,
+     "name": "стандарт",
+     "area": 6037578.950819151,
+     "apex": 1771.0,
+     "interference": false,
+     "mu": 1769.611633232636,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 28,
+     "name": "стандарт",
+     "area": 5992505.3536762735,
+     "apex": 1829.0,
+     "interference": false,
+     "mu": 1827.6285441076093,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 29,
+     "name": "стандарт",
+     "area": 6001303.478287251,
+     "apex": 1891.0,
+     "interference": false,
+     "mu": 1889.766173768609,
+     "sigma": 3.0,
+     "tau": 1.5
+    }
+   ],
+   "clean_trapezoid": 168093372.3982345
+  },
+  "144.0": {
+   "role": "субстрат",
+   "noise": 60,
+   "peaks": [
+    {
+     "position": 1,
+     "name": "субстрат",
+     "area": 2396698.3320368174,
+     "apex": 208.0,
+     "interference": false,
+     "mu": 205.99608906080695,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 2,
+     "name": "субстрат",
+     "area": 2043680.1562604806,
+     "apex": 266.0,
+     "interference": false,
+     "mu": 264.4022608834714,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 3,
+     "name": "субстрат",
+     "area": 1713869.950901187,
+     "apex": 326.0,
+     "interference": false,
+     "mu": 324.40248384499336,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 4,
+     "name": "субстрат",
+     "area": 1457323.4246984706,
+     "apex": 386.0,
+     "interference": false,
+     "mu": 383.9798318842745,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 5,
+     "name": "субстрат",
+     "area": 1245926.2015911308,
+     "apex": 447.0,
+     "interference": false,
+     "mu": 445.7558255732425,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 6,
+     "name": "субстрат",
+     "area": 1070069.095037539,
+     "apex": 508.0,
+     "interference": false,
+     "mu": 506.3948718741191,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 7,
+     "name": "субстрат",
+     "area": 926077.3553740749,
+     "apex": 566.0,
+     "interference": false,
+     "mu": 564.4418259829307,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 8,
+     "name": "субстрат",
+     "area": 808334.3865872532,
+     "apex": 625.0,
+     "interference": false,
+     "mu": 623.10761309202,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 9,
+     "name": "субстрат",
+     "area": 724791.8564400269,
+     "apex": 686.0,
+     "interference": false,
+     "mu": 683.8962838958544,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 10,
+     "name": "субстрат",
+     "area": 647228.0975842987,
+     "apex": 748.0,
+     "interference": false,
+     "mu": 745.8823566349014,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 11,
+     "name": "субстрат",
+     "area": 579602.9919151692,
+     "apex": 808.0,
+     "interference": false,
+     "mu": 805.945264025324,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 12,
+     "name": "субстрат",
+     "area": 531594.3346724185,
+     "apex": 868.0,
+     "interference": false,
+     "mu": 866.8034471836736,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 13,
+     "name": "субстрат",
+     "area": 499372.24832017184,
+     "apex": 928.0,
+     "interference": false,
+     "mu": 926.0976573265037,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 14,
+     "name": "субстрат",
+     "area": 454518.95864651765,
+     "apex": 986.0,
+     "interference": false,
+     "mu": 984.2482732356298,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 16,
+     "name": "субстрат",
+     "area": 2377241.2721830746,
+     "apex": 1109.0,
+     "interference": false,
+     "mu": 1106.9780322635418,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 17,
+     "name": "субстрат",
+     "area": 2002397.5892546347,
+     "apex": 1166.0,
+     "interference": false,
+     "mu": 1164.3649786470364,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 18,
+     "name": "субстрат",
+     "area": 1708954.2611100443,
+     "apex": 1227.0,
+     "interference": false,
+     "mu": 1224.9122978235084,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 19,
+     "name": "субстрат",
+     "area": 1478677.4523204032,
+     "apex": 1287.0,
+     "interference": false,
+     "mu": 1285.6293111945783,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 20,
+     "name": "субстрат",
+     "area": 1235110.63698002,
+     "apex": 1346.0,
+     "interference": false,
+     "mu": 1344.0746248242579,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 21,
+     "name": "субстрат",
+     "area": 1091541.8311337791,
+     "apex": 1406.0,
+     "interference": false,
+     "mu": 1404.7566156921118,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 22,
+     "name": "субстрат",
+     "area": 927870.8780464409,
+     "apex": 1466.0,
+     "interference": false,
+     "mu": 1464.3500470629112,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 23,
+     "name": "субстрат",
+     "area": 808311.6869875569,
+     "apex": 1526.0,
+     "interference": false,
+     "mu": 1524.7201990561653,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 24,
+     "name": "субстрат",
+     "area": 726023.3151898582,
+     "apex": 1585.0,
+     "interference": false,
+     "mu": 1583.6243210563505,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 25,
+     "name": "субстрат",
+     "area": 651100.4397629176,
+     "apex": 1646.0,
+     "interference": false,
+     "mu": 1644.7924136556637,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 26,
+     "name": "субстрат",
+     "area": 584984.0363497336,
+     "apex": 1706.0,
+     "interference": false,
+     "mu": 1704.4534239120928,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 27,
+     "name": "субстрат",
+     "area": 536022.9333554053,
+     "apex": 1768.0,
+     "interference": false,
+     "mu": 1766.611633232636,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 28,
+     "name": "субстрат",
+     "area": 489895.0049502891,
+     "apex": 1826.0,
+     "interference": false,
+     "mu": 1824.6285441076093,
+     "sigma": 3.2,
+     "tau": 2.0
+    },
+    {
+     "position": 29,
+     "name": "субстрат",
+     "area": 456073.5730632453,
+     "apex": 1888.0,
+     "interference": false,
+     "mu": 1886.766173768609,
+     "sigma": 3.2,
+     "tau": 2.0
+    }
+   ],
+   "clean_trapezoid": 30173292.300752964
+  },
+  "158.0": {
+   "role": "продукт; бланк в нулевой точке; мешающий пик через 20 с",
+   "noise": 50,
+   "peaks": [
+    {
+     "position": 1,
+     "name": "продукт",
+     "area": 0.0,
+     "apex": null,
+     "interference": false,
+     "mu": 210.99608906080695,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 1,
+     "name": "мешающий",
+     "area": 2496560.7625383516,
+     "apex": 232.0,
+     "interference": true,
+     "mu": 230.99608906080695,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 2,
+     "name": "продукт",
+     "area": 275182.0076836468,
+     "apex": 271.0,
+     "interference": false,
+     "mu": 269.4022608834714,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 2,
+     "name": "мешающий",
+     "area": 2530140.590643319,
+     "apex": 291.0,
+     "interference": true,
+     "mu": 289.4022608834714,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 3,
+     "name": "продукт",
+     "area": 496314.75001631246,
+     "apex": 331.0,
+     "interference": false,
+     "mu": 329.40248384499336,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 3,
+     "name": "мешающий",
+     "area": 2509073.542629192,
+     "apex": 351.0,
+     "interference": true,
+     "mu": 349.40248384499336,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 4,
+     "name": "продукт",
+     "area": 679027.9142699039,
+     "apex": 390.0,
+     "interference": false,
+     "mu": 388.9798318842745,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 4,
+     "name": "мешающий",
+     "area": 2508294.2757045166,
+     "apex": 410.0,
+     "interference": true,
+     "mu": 408.9798318842745,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 5,
+     "name": "продукт",
+     "area": 827557.7365958324,
+     "apex": 452.0,
+     "interference": false,
+     "mu": 450.7558255732425,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 5,
+     "name": "мешающий",
+     "area": 2504694.8258596836,
+     "apex": 472.0,
+     "interference": true,
+     "mu": 470.7558255732425,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 6,
+     "name": "продукт",
+     "area": 945990.4094436845,
+     "apex": 513.0,
+     "interference": false,
+     "mu": 511.3948718741191,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 6,
+     "name": "мешающий",
+     "area": 2494224.654436143,
+     "apex": 533.0,
+     "interference": true,
+     "mu": 531.3948718741191,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 7,
+     "name": "продукт",
+     "area": 1040980.329996475,
+     "apex": 571.0,
+     "interference": false,
+     "mu": 569.4418259829307,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 7,
+     "name": "мешающий",
+     "area": 2482760.2264261874,
+     "apex": 591.0,
+     "interference": true,
+     "mu": 589.4418259829307,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 8,
+     "name": "продукт",
+     "area": 1116950.9364404809,
+     "apex": 629.0,
+     "interference": false,
+     "mu": 628.10761309202,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 8,
+     "name": "мешающий",
+     "area": 2470901.7683374234,
+     "apex": 649.0,
+     "interference": true,
+     "mu": 648.10761309202,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 9,
+     "name": "продукт",
+     "area": 1198493.2390869616,
+     "apex": 690.0,
+     "interference": false,
+     "mu": 688.8962838958544,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 9,
+     "name": "мешающий",
+     "area": 2502794.15746018,
+     "apex": 710.0,
+     "interference": true,
+     "mu": 708.8962838958544,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 10,
+     "name": "продукт",
+     "area": 1252245.982420643,
+     "apex": 752.0,
+     "interference": false,
+     "mu": 750.8823566349014,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 10,
+     "name": "мешающий",
+     "area": 2500387.9926804155,
+     "apex": 772.0,
+     "interference": true,
+     "mu": 770.8823566349014,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 11,
+     "name": "продукт",
+     "area": 1286782.122813903,
+     "apex": 812.0,
+     "interference": false,
+     "mu": 810.945264025324,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 11,
+     "name": "мешающий",
+     "area": 2480310.379015243,
+     "apex": 832.0,
+     "interference": true,
+     "mu": 830.945264025324,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 12,
+     "name": "продукт",
+     "area": 1331060.255306338,
+     "apex": 873.0,
+     "interference": false,
+     "mu": 871.8034471836736,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 12,
+     "name": "мешающий",
+     "area": 2494873.6376055125,
+     "apex": 893.0,
+     "interference": true,
+     "mu": 891.8034471836736,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 13,
+     "name": "продукт",
+     "area": 1388572.1414474829,
+     "apex": 932.0,
+     "interference": false,
+     "mu": 931.0976573265037,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 13,
+     "name": "мешающий",
+     "area": 2545180.464944425,
+     "apex": 952.0,
+     "interference": true,
+     "mu": 951.0976573265037,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 14,
+     "name": "продукт",
+     "area": 1384156.9958583312,
+     "apex": 991.0,
+     "interference": false,
+     "mu": 989.2482732356298,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 14,
+     "name": "мешающий",
+     "area": 2492019.5342168557,
+     "apex": 1011.0,
+     "interference": true,
+     "mu": 1009.2482732356298,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 16,
+     "name": "продукт",
+     "area": 0.0,
+     "apex": null,
+     "interference": false,
+     "mu": 1111.9780322635418,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 16,
+     "name": "мешающий",
+     "area": 2476292.9918573694,
+     "apex": 1133.0,
+     "interference": true,
+     "mu": 1131.9780322635418,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 17,
+     "name": "продукт",
+     "area": 269623.30044846464,
+     "apex": 1171.0,
+     "interference": false,
+     "mu": 1169.3649786470364,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 17,
+     "name": "мешающий",
+     "area": 2479031.468627589,
+     "apex": 1191.0,
+     "interference": true,
+     "mu": 1189.3649786470364,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 18,
+     "name": "продукт",
+     "area": 494891.22931769356,
+     "apex": 1231.0,
+     "interference": false,
+     "mu": 1229.9122978235084,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 18,
+     "name": "мешающий",
+     "area": 2501877.064744599,
+     "apex": 1251.0,
+     "interference": true,
+     "mu": 1249.9122978235084,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 19,
+     "name": "продукт",
+     "area": 688977.6485510111,
+     "apex": 1292.0,
+     "interference": false,
+     "mu": 1290.6293111945783,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 19,
+     "name": "мешающий",
+     "area": 2545048.083637311,
+     "apex": 1312.0,
+     "interference": true,
+     "mu": 1310.6293111945783,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 20,
+     "name": "продукт",
+     "area": 820373.9209266969,
+     "apex": 1350.0,
+     "interference": false,
+     "mu": 1349.0746248242579,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 20,
+     "name": "мешающий",
+     "area": 2482952.214872287,
+     "apex": 1370.0,
+     "interference": true,
+     "mu": 1369.0746248242579,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 21,
+     "name": "продукт",
+     "area": 964973.2980307487,
+     "apex": 1411.0,
+     "interference": false,
+     "mu": 1409.7566156921118,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 21,
+     "name": "мешающий",
+     "area": 2544275.467059195,
+     "apex": 1431.0,
+     "interference": true,
+     "mu": 1429.7566156921118,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 22,
+     "name": "продукт",
+     "area": 1042996.3838525609,
+     "apex": 1471.0,
+     "interference": false,
+     "mu": 1469.3500470629112,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 22,
+     "name": "мешающий",
+     "area": 2487568.557750027,
+     "apex": 1491.0,
+     "interference": true,
+     "mu": 1489.3500470629112,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 23,
+     "name": "продукт",
+     "area": 1116919.5702886032,
+     "apex": 1531.0,
+     "interference": false,
+     "mu": 1529.7201990561653,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 23,
+     "name": "мешающий",
+     "area": 2470832.3806162514,
+     "apex": 1551.0,
+     "interference": true,
+     "mu": 1549.7201990561653,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 24,
+     "name": "продукт",
+     "area": 1200529.5409200653,
+     "apex": 1590.0,
+     "interference": false,
+     "mu": 1588.6243210563505,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 24,
+     "name": "мешающий",
+     "area": 2507046.533831197,
+     "apex": 1610.0,
+     "interference": true,
+     "mu": 1608.6243210563505,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 25,
+     "name": "продукт",
+     "area": 1259738.124609513,
+     "apex": 1651.0,
+     "interference": false,
+     "mu": 1649.7924136556637,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 25,
+     "name": "мешающий",
+     "area": 2515347.7231419124,
+     "apex": 1671.0,
+     "interference": true,
+     "mu": 1669.7924136556637,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 26,
+     "name": "продукт",
+     "area": 1298728.6308151558,
+     "apex": 1711.0,
+     "interference": false,
+     "mu": 1709.4534239120928,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 26,
+     "name": "мешающий",
+     "area": 2503337.6244697412,
+     "apex": 1731.0,
+     "interference": true,
+     "mu": 1729.4534239120928,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 27,
+     "name": "продукт",
+     "area": 1342149.0335516105,
+     "apex": 1773.0,
+     "interference": false,
+     "mu": 1771.611633232636,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 27,
+     "name": "мешающий",
+     "area": 2515657.896174646,
+     "apex": 1793.0,
+     "interference": true,
+     "mu": 1791.611633232636,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 28,
+     "name": "продукт",
+     "area": 1362219.383228729,
+     "apex": 1831.0,
+     "interference": false,
+     "mu": 1829.6285441076093,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 28,
+     "name": "мешающий",
+     "area": 2496877.230698447,
+     "apex": 1851.0,
+     "interference": true,
+     "mu": 1849.6285441076093,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 29,
+     "name": "продукт",
+     "area": 1388891.2987511822,
+     "apex": 1893.0,
+     "interference": false,
+     "mu": 1891.766173768609,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 29,
+     "name": "мешающий",
+     "area": 2500543.115953021,
+     "apex": 1913.0,
+     "interference": true,
+     "mu": 1911.766173768609,
+     "sigma": 3.0,
+     "tau": 1.5
+    }
+   ],
+   "clean_trapezoid": 96513231.35060307
+  },
+  "172.0": {
+   "role": "промежуточное вещество, слабый канал",
+   "noise": 30,
+   "peaks": [
+    {
+     "position": 1,
+     "name": "промежуточное",
+     "area": 599.1745830092044,
+     "apex": 212.0,
+     "interference": false,
+     "mu": 209.99608906080695,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 2,
+     "name": "промежуточное",
+     "area": 10186.038666396535,
+     "apex": 270.0,
+     "interference": false,
+     "mu": 268.4022608834714,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 3,
+     "name": "промежуточное",
+     "area": 13592.527954699217,
+     "apex": 330.0,
+     "interference": false,
+     "mu": 328.40248384499336,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 4,
+     "name": "промежуточное",
+     "area": 14094.456295779506,
+     "apex": 390.0,
+     "interference": false,
+     "mu": 387.9798318842745,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 5,
+     "name": "промежуточное",
+     "area": 13199.412924207136,
+     "apex": 451.0,
+     "interference": false,
+     "mu": 449.7558255732425,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 6,
+     "name": "промежуточное",
+     "area": 11726.735290123897,
+     "apex": 512.0,
+     "interference": false,
+     "mu": 510.3948718741191,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 7,
+     "name": "промежуточное",
+     "area": 10132.890234993938,
+     "apex": 570.0,
+     "interference": false,
+     "mu": 568.4418259829307,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 8,
+     "name": "промежуточное",
+     "area": 8619.58030941341,
+     "apex": 629.0,
+     "interference": false,
+     "mu": 627.10761309202,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 9,
+     "name": "промежуточное",
+     "area": 7399.173297040683,
+     "apex": 690.0,
+     "interference": false,
+     "mu": 687.8962838958544,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 10,
+     "name": "промежуточное",
+     "area": 6238.789255909055,
+     "apex": 752.0,
+     "interference": false,
+     "mu": 749.8823566349014,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 11,
+     "name": "промежуточное",
+     "area": 5217.1896538283545,
+     "apex": 812.0,
+     "interference": false,
+     "mu": 809.945264025324,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 12,
+     "name": "промежуточное",
+     "area": 4428.504828867918,
+     "apex": 872.0,
+     "interference": false,
+     "mu": 870.8034471836736,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 13,
+     "name": "промежуточное",
+     "area": 3822.6983280858026,
+     "apex": 932.0,
+     "interference": false,
+     "mu": 930.0976573265037,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 14,
+     "name": "промежуточное",
+     "area": 3179.8476938227036,
+     "apex": 990.0,
+     "interference": false,
+     "mu": 988.2482732356298,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 16,
+     "name": "промежуточное",
+     "area": 594.3103180457687,
+     "apex": 1113.0,
+     "interference": false,
+     "mu": 1110.9780322635418,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 17,
+     "name": "промежуточное",
+     "area": 9980.279549696448,
+     "apex": 1170.0,
+     "interference": false,
+     "mu": 1168.3649786470364,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 18,
+     "name": "промежуточное",
+     "area": 13553.542119824404,
+     "apex": 1231.0,
+     "interference": false,
+     "mu": 1228.9122978235084,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 19,
+     "name": "промежуточное",
+     "area": 14300.981082216993,
+     "apex": 1291.0,
+     "interference": false,
+     "mu": 1289.6293111945783,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 20,
+     "name": "промежуточное",
+     "area": 13084.832218601794,
+     "apex": 1350.0,
+     "interference": false,
+     "mu": 1348.0746248242579,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 21,
+     "name": "промежуточное",
+     "area": 11962.051956424275,
+     "apex": 1410.0,
+     "interference": false,
+     "mu": 1408.7566156921118,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 22,
+     "name": "промежуточное",
+     "area": 10152.514479413258,
+     "apex": 1470.0,
+     "interference": false,
+     "mu": 1468.3500470629112,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 23,
+     "name": "промежуточное",
+     "area": 8619.338254855518,
+     "apex": 1530.0,
+     "interference": false,
+     "mu": 1528.7201990561653,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 24,
+     "name": "промежуточное",
+     "area": 7411.744874131675,
+     "apex": 1589.0,
+     "interference": false,
+     "mu": 1587.6243210563505,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 25,
+     "name": "промежуточное",
+     "area": 6276.115705223199,
+     "apex": 1650.0,
+     "interference": false,
+     "mu": 1648.7924136556637,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 26,
+     "name": "промежуточное",
+     "area": 5265.626134906611,
+     "apex": 1710.0,
+     "interference": false,
+     "mu": 1708.4534239120928,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 27,
+     "name": "промежуточное",
+     "area": 4465.397755247222,
+     "apex": 1772.0,
+     "interference": false,
+     "mu": 1770.611633232636,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 28,
+     "name": "промежуточное",
+     "area": 3750.149958594342,
+     "apex": 1830.0,
+     "interference": false,
+     "mu": 1828.6285441076093,
+     "sigma": 3.4,
+     "tau": 2.0
+    },
+    {
+     "position": 29,
+     "name": "промежуточное",
+     "area": 3190.7238893559675,
+     "apex": 1892.0,
+     "interference": false,
+     "mu": 1890.766173768609,
+     "sigma": 3.4,
+     "tau": 2.0
+    }
+   ],
+   "clean_trapezoid": 225044.62761271483
+  },
+  "186.0": {
+   "role": "маленький пик на хвосте большого пика предыдущей инъекции",
+   "noise": 50,
+   "peaks": [
+    {
+     "position": 1,
+     "name": "большой",
+     "area": 1997248.6100306811,
+     "apex": 240.0,
+     "interference": true,
+     "mu": 236.99608906080695,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 1,
+     "name": "на хвосте",
+     "area": 399449.72200613626,
+     "apex": 212.0,
+     "interference": false,
+     "mu": 210.99608906080695,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 2,
+     "name": "большой",
+     "area": 2024112.4725146552,
+     "apex": 299.0,
+     "interference": true,
+     "mu": 295.4022608834714,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 2,
+     "name": "на хвосте",
+     "area": 340613.3593767468,
+     "apex": 271.0,
+     "interference": false,
+     "mu": 269.4022608834714,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 3,
+     "name": "большой",
+     "area": 2007258.8341033538,
+     "apex": 359.0,
+     "interference": true,
+     "mu": 355.40248384499336,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 3,
+     "name": "на хвосте",
+     "area": 285644.9918168645,
+     "apex": 331.0,
+     "interference": false,
+     "mu": 329.40248384499336,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 4,
+     "name": "большой",
+     "area": 2006635.4205636135,
+     "apex": 418.0,
+     "interference": true,
+     "mu": 414.9798318842745,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 4,
+     "name": "на хвосте",
+     "area": 242887.23744974507,
+     "apex": 390.0,
+     "interference": false,
+     "mu": 388.9798318842745,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 5,
+     "name": "большой",
+     "area": 2003755.860687747,
+     "apex": 480.0,
+     "interference": true,
+     "mu": 476.7558255732425,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 5,
+     "name": "на хвосте",
+     "area": 207654.36693185515,
+     "apex": 452.0,
+     "interference": false,
+     "mu": 450.7558255732425,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 6,
+     "name": "большой",
+     "area": 1995379.7235489143,
+     "apex": 541.0,
+     "interference": true,
+     "mu": 537.3948718741191,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 6,
+     "name": "на хвосте",
+     "area": 178344.84917292316,
+     "apex": 513.0,
+     "interference": false,
+     "mu": 511.3948718741191,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 7,
+     "name": "большой",
+     "area": 1986208.1811409497,
+     "apex": 599.0,
+     "interference": true,
+     "mu": 595.4418259829307,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 7,
+     "name": "на хвосте",
+     "area": 154346.22589567915,
+     "apex": 571.0,
+     "interference": false,
+     "mu": 569.4418259829307,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 8,
+     "name": "большой",
+     "area": 1976721.4146699389,
+     "apex": 658.0,
+     "interference": true,
+     "mu": 654.10761309202,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 8,
+     "name": "на хвосте",
+     "area": 134722.39776454217,
+     "apex": 629.0,
+     "interference": false,
+     "mu": 628.10761309202,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 9,
+     "name": "большой",
+     "area": 2002235.3259681442,
+     "apex": 718.0,
+     "interference": true,
+     "mu": 714.8962838958544,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 9,
+     "name": "на хвосте",
+     "area": 120798.64274000448,
+     "apex": 690.0,
+     "interference": false,
+     "mu": 688.8962838958544,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 10,
+     "name": "большой",
+     "area": 2000310.3941443325,
+     "apex": 780.0,
+     "interference": true,
+     "mu": 776.8823566349014,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 10,
+     "name": "на хвосте",
+     "area": 107871.34959738312,
+     "apex": 752.0,
+     "interference": false,
+     "mu": 750.8823566349014,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 11,
+     "name": "большой",
+     "area": 1984248.3032121945,
+     "apex": 840.0,
+     "interference": true,
+     "mu": 836.945264025324,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 11,
+     "name": "на хвосте",
+     "area": 96600.4986525282,
+     "apex": 812.0,
+     "interference": false,
+     "mu": 810.945264025324,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 12,
+     "name": "большой",
+     "area": 1995898.91008441,
+     "apex": 901.0,
+     "interference": true,
+     "mu": 897.8034471836736,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 12,
+     "name": "на хвосте",
+     "area": 88599.05577873642,
+     "apex": 873.0,
+     "interference": false,
+     "mu": 871.8034471836736,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 13,
+     "name": "большой",
+     "area": 2036144.3719555398,
+     "apex": 961.0,
+     "interference": true,
+     "mu": 957.0976573265037,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 13,
+     "name": "на хвосте",
+     "area": 83228.70805336197,
+     "apex": 932.0,
+     "interference": false,
+     "mu": 931.0976573265037,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 14,
+     "name": "большой",
+     "area": 1993615.6273734844,
+     "apex": 1019.0,
+     "interference": true,
+     "mu": 1015.2482732356298,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 14,
+     "name": "на хвосте",
+     "area": 75753.1597744196,
+     "apex": 991.0,
+     "interference": false,
+     "mu": 989.2482732356298,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 16,
+     "name": "большой",
+     "area": 1981034.3934858954,
+     "apex": 1141.0,
+     "interference": true,
+     "mu": 1137.9780322635418,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 16,
+     "name": "на хвосте",
+     "area": 396206.8786971791,
+     "apex": 1113.0,
+     "interference": false,
+     "mu": 1111.9780322635418,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 17,
+     "name": "большой",
+     "area": 1983225.174902071,
+     "apex": 1199.0,
+     "interference": true,
+     "mu": 1195.3649786470364,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 17,
+     "name": "на хвосте",
+     "area": 333732.93154243915,
+     "apex": 1171.0,
+     "interference": false,
+     "mu": 1169.3649786470364,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 18,
+     "name": "большой",
+     "area": 2001501.6517956795,
+     "apex": 1259.0,
+     "interference": true,
+     "mu": 1255.9122978235084,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 18,
+     "name": "на хвосте",
+     "area": 284825.7101850074,
+     "apex": 1231.0,
+     "interference": false,
+     "mu": 1229.9122978235084,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 19,
+     "name": "большой",
+     "area": 2036038.466909849,
+     "apex": 1320.0,
+     "interference": true,
+     "mu": 1316.6293111945783,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 19,
+     "name": "на хвосте",
+     "area": 246446.24205340052,
+     "apex": 1292.0,
+     "interference": false,
+     "mu": 1290.6293111945783,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 20,
+     "name": "большой",
+     "area": 1986361.7718978296,
+     "apex": 1379.0,
+     "interference": true,
+     "mu": 1375.0746248242579,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 20,
+     "name": "на хвосте",
+     "area": 205851.77283000335,
+     "apex": 1350.0,
+     "interference": false,
+     "mu": 1349.0746248242579,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 21,
+     "name": "большой",
+     "area": 2035420.373647356,
+     "apex": 1439.0,
+     "interference": true,
+     "mu": 1435.7566156921118,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 21,
+     "name": "на хвосте",
+     "area": 181923.63852229647,
+     "apex": 1411.0,
+     "interference": false,
+     "mu": 1409.7566156921118,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 22,
+     "name": "большой",
+     "area": 1990054.8462000217,
+     "apex": 1499.0,
+     "interference": true,
+     "mu": 1495.3500470629112,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 22,
+     "name": "на хвосте",
+     "area": 154645.14634107347,
+     "apex": 1471.0,
+     "interference": false,
+     "mu": 1469.3500470629112,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 23,
+     "name": "большой",
+     "area": 1976665.9044930013,
+     "apex": 1559.0,
+     "interference": true,
+     "mu": 1555.7201990561653,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 23,
+     "name": "на хвосте",
+     "area": 134718.61449792614,
+     "apex": 1531.0,
+     "interference": false,
+     "mu": 1529.7201990561653,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 24,
+     "name": "большой",
+     "area": 2005637.2270649576,
+     "apex": 1618.0,
+     "interference": true,
+     "mu": 1614.6243210563505,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 24,
+     "name": "на хвосте",
+     "area": 121003.88586497636,
+     "apex": 1590.0,
+     "interference": false,
+     "mu": 1588.6243210563505,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 25,
+     "name": "большой",
+     "area": 2012278.17851353,
+     "apex": 1679.0,
+     "interference": true,
+     "mu": 1675.7924136556637,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 25,
+     "name": "на хвосте",
+     "area": 108516.73996048626,
+     "apex": 1651.0,
+     "interference": false,
+     "mu": 1649.7924136556637,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 26,
+     "name": "большой",
+     "area": 2002670.0995757931,
+     "apex": 1739.0,
+     "interference": true,
+     "mu": 1735.4534239120928,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 26,
+     "name": "на хвосте",
+     "area": 97497.33939162226,
+     "apex": 1711.0,
+     "interference": false,
+     "mu": 1709.4534239120928,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 27,
+     "name": "большой",
+     "area": 2012526.316939717,
+     "apex": 1801.0,
+     "interference": true,
+     "mu": 1797.611633232636,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 27,
+     "name": "на хвосте",
+     "area": 89337.15555923422,
+     "apex": 1773.0,
+     "interference": false,
+     "mu": 1771.611633232636,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 28,
+     "name": "большой",
+     "area": 1997501.784558758,
+     "apex": 1859.0,
+     "interference": true,
+     "mu": 1855.6285441076093,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 28,
+     "name": "на хвосте",
+     "area": 81649.16749171485,
+     "apex": 1831.0,
+     "interference": false,
+     "mu": 1829.6285441076093,
+     "sigma": 3.0,
+     "tau": 1.5
+    },
+    {
+     "position": 29,
+     "name": "большой",
+     "area": 2000434.4927624168,
+     "apex": 1921.0,
+     "interference": true,
+     "mu": 1917.766173768609,
+     "sigma": 3.0,
+     "tau": 8.0
+    },
+    {
+     "position": 29,
+     "name": "на хвосте",
+     "area": 76012.26217720755,
+     "apex": 1893.0,
+     "interference": false,
+     "mu": 1891.766173768609,
+     "sigma": 3.0,
+     "tau": 1.5
+    }
+   ],
+   "clean_trapezoid": 61059106.82316862
+  }
+ }
+}

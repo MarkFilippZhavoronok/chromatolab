@@ -1,0 +1,29 @@
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# macOS, Windows, editors
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Your own measurement data and sessions: keep them out of the repository.
+# The synthetic example and its true areas below are part of the repository.
+*.cdf
+*.CDF
+!example/example_series_S-1_S-2.CDF
+*.json
+!tests/example_series.truth.json
+*.csv
+*.xlsx

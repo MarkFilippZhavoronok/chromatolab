@@ -1,0 +1,114 @@
+CHECK OF THE "DISPUTED BASELINE" NOTE · 2026-12-13
+Rule: |A(level) − A(line)| > 20 % of the larger absolute area and > 10·σ·W (σ is the channel noise from background stretches, PeakTools.channelNoise, W is the window width, s).
+Tail skim: baseline B(t) = L + ys·(ye/ys)^((t − ts)/(te − ts)), L is the background level, ys and ye are the signal at the limits (mean over 5 scans) minus L;
+if ys ≤ 0 or ye ≤ 0 the baseline equals L. "Best" is the baseline with the smallest |error| of the three.
+Error is (area − true area of the whole peak) / true area. Limits are the v2 proposal, except for the cut tail.
+
+1. Flat background, single peak (S/N 20–1000, tail τ 0–6 s): no note needed
+  cases 400; disputed baseline in 0 (0 %)
+  area error, median [5 %; 95 %]: background level -0.0 % [-1.0 %; 0.6 %], line -0.0 % [-2.1 %; 1.4 %], tail skim -0.1 % [-1.1 %; 0.3 %]
+  without a note: largest error of level or line 24.0 %; both errors > 10 %: 0
+
+2. Weak peak on a flat background (S/N 5–20): no note needed
+  cases 380; disputed baseline in 0 (0 %)
+  area error, median [5 %; 95 %]: background level -1.0 % [-11.2 %; 13.4 %], line -0.1 % [-32.3 %; 32.8 %], tail skim -2.5 % [-13.9 %; 8.1 %]
+  without a note: largest error of level or line 92.3 %; both errors > 10 %: 37
+
+3. Linear background drift under the peak (change over 60 s: 5–40 % of the height)
+  cases 387; disputed baseline in 342 (88 %)
+  area error, median [5 %; 95 %]: background level 75.4 % [19.8 %; 172.7 %], line -0.1 % [-1.8 %; 3.1 %], tail skim 4.3 % [1.1 %; 16.2 %]
+  closest to the truth among disputed: background level 0, line 334, skim 8
+  baseline hint (lean): given in 342, best of the three in 333; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 0.5 % (best of the three baselines: 0.4 %, background level: 81.8 %)
+  causes: rise → line (best) 333, rise → line (better skim) 8, rise → skim (better line) 1
+  without a note: largest error of level or line 102.0 %; both errors > 10 %: 4
+
+4. Peak on the decay of a large neighboring peak (exponential, 10–100 % of the peak height at its apex, decay τ 10–40 s)
+  cases 176; disputed baseline in 169 (96 %)
+  area error, median [5 %; 95 %]: background level 60.8 % [19.4 %; 126.8 %], line -13.9 % [-34.5 %; -3.0 %], tail skim -10.8 % [-32.3 %; -0.2 %]
+  closest to the truth among disputed: background level 8, line 1, skim 160
+  baseline hint (lean): given in 169, best of the three in 160; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 10.8 % (best of the three baselines: 10.5 %, background level: 63.3 %)
+  causes: rise → skim (best) 160, rise → skim (better level) 8, rise → skim (better line) 1
+  without a note: largest error of level or line 55.5 %; both errors > 10 %: 3
+
+5. Window cut on the tail (right limit at 5–30 % of the height), flat background
+  cases 400; disputed baseline in 197 (49 %)
+  area error, median [5 %; 95 %]: background level -6.2 % [-12.8 %; -1.7 %], line -26.7 % [-41.0 %; -10.2 %], tail skim -8.3 % [-19.5 %; -2.0 %]
+  closest to the truth among disputed: background level 197, line 0, skim 0
+  baseline hint (lean): given in 197, best of the three in 197; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 8.3 % (best of the three baselines: 8.3 %, background level: 8.3 %)
+  causes: tail → level (best) 197
+  without a note: largest error of level or line 45.2 %; both errors > 10 %: 11
+
+6. Peak on the rise of the next large peak (exponential toward the next peak, 10–100 % of the peak height at the peak)
+  cases 167; disputed baseline in 159 (95 %)
+  area error, median [5 %; 95 %]: background level 58.2 % [21.8 %; 128.7 %], line -12.2 % [-34.0 %; -2.0 %], tail skim -8.6 % [-32.8 %; 0.0 %]
+  closest to the truth among disputed: background level 7, line 1, skim 151
+  baseline hint (lean): given in 159, best of the three in 151; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 9.9 % (best of the three baselines: 9.9 %, background level: 60.7 %)
+  causes: rise → skim (best) 151, rise → skim (better level) 7, rise → skim (better line) 1
+  without a note: largest error of level or line 33.0 %; both errors > 10 %: 2
+
+7. Mixed: window cut on the tail (5–30 % of the height) and background drift of 5–20 % of the height over 60 s
+  cases 392; disputed baseline in 371 (95 %)
+  area error, median [5 %; 95 %]: background level 23.6 % [5.9 %; 53.1 %], line -26.4 % [-41.4 %; -10.2 %], tail skim -21.4 % [-37.7 %; -6.5 %]
+  closest to the truth among disputed: background level 171, line 40, skim 160
+  baseline hint (lean): given in 371, best of the three in 197; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 21.2 % (best of the three baselines: 15.0 %, background level: 24.8 %)
+  causes: rise → line (best) 12, rise → line (better level) 66, rise → line (better skim) 59, rise → skim (best) 86, rise → skim (better level) 6, tail → level (best) 99, tail → level (better line) 28, tail → level (better skim) 15
+  without a note: largest error of level or line 45.0 %; both errors > 10 %: 11
+
+8. Two overlapping peaks of comparable height (neighbor 0.3–3 heights, resolution 0.7–1.2), limit in the valley
+  cases 393; disputed baseline in 361 (92 %)
+  area error, median [5 %; 95 %]: background level -0.9 % [-12.1 %; 1.9 %], line -54.9 % [-118.5 %; -17.5 %], tail skim -8.7 % [-40.1 %; 0.8 %]
+  closest to the truth among disputed: background level 361, line 0, skim 0
+  baseline hint (lean): given in 305, best of the three in 299; no hint (area ≤ 0 or no data beyond the limit): 56
+  |error| with the hint, median: 1.2 % (best of the three baselines: 1.2 %, background level: 1.2 %)
+  causes: negative 56, rider → skim (better level) 6, tail → level (best) 5, valley → level (best) 294
+  without a note: largest error of level or line 93.0 %; both errors > 10 %: 0
+
+9. Small peak (5–20 % of the height) on the tail of a large neighbor (tail τ 5–15 s, 3–6 σ away), limit in the valley
+  cases 307; disputed baseline in 307 (100 %)
+  area error, median [5 %; 95 %]: background level 81.4 % [19.5 %; 198.8 %], line -71.2 % [-125.3 %; -28.7 %], tail skim -14.7 % [-33.1 %; -4.5 %]
+  closest to the truth among disputed: background level 13, line 0, skim 294
+  baseline hint (lean): given in 291, best of the three in 264; no hint (area ≤ 0 or no data beyond the limit): 16
+  |error| with the hint, median: 16.5 % (best of the three baselines: 14.7 %, background level: 85.9 %)
+  causes: negative 16, rider → skim (best) 244, rider → skim (better level) 3, rise → line (better skim) 2, rise → skim (best) 16, valley → level (best) 4, valley → level (better skim) 22
+
+10. Peak on the tail or slope of a neighbor, broad set (neighbor Gaussian or tailing with τ 2–14 s, 0.5–50 times higher than the window peak, 2–6 σ away; window peak with or without a tail), limit in the valley
+  cases 519; disputed baseline in 414 (80 %)
+  area error, median [5 %; 95 %]: background level 7.2 % [-8.5 %; 113.3 %], line -45.8 % [-135.4 %; -7.2 %], tail skim -5.6 % [-35.7 %; 11.1 %]
+  closest to the truth among disputed: background level 222, line 0, skim 192
+  baseline hint (lean): given in 354, best of the three in 269; no hint (area ≤ 0 or no data beyond the limit): 60
+  |error| with the hint, median: 6.6 % (best of the three baselines: 5.0 %, background level: 14.4 %)
+  causes: negative 60, rider → skim (best) 111, rider → skim (better level) 18, rise → line (better skim) 2, rise → skim (best) 12, rise → skim (better level) 6, valley → level (best) 146, valley → level (better skim) 59
+  without a note: largest error of level or line 90.6 %; both errors > 10 %: 7
+
+11. Peak higher than a tailing neighbor (neighbor 0.3–1 of the window peak height, tail τ 4–14 s, 2–6 σ away), limit in the valley
+  cases 438; disputed baseline in 323 (74 %)
+  area error, median [5 %; 95 %]: background level 15.2 % [2.9 %; 48.9 %], line -17.9 % [-47.4 %; -5.6 %], tail skim -2.4 % [-7.6 %; 6.9 %]
+  closest to the truth among disputed: background level 37, line 0, skim 286
+  baseline hint (lean): given in 323, best of the three in 182; no hint (area ≤ 0 or no data beyond the limit): 0
+  |error| with the hint, median: 5.8 % (best of the three baselines: 3.6 %, background level: 19.4 %)
+  causes: rider → skim (best) 152, rider → skim (better level) 8, rise → line (better skim) 2, rise → skim (best) 1, valley → level (best) 29, valley → level (better skim) 131
+  without a note: largest error of level or line 44.1 %; both errors > 10 %: 11
+
+Summary (three baselines; channel noise from background stretches): on a flat background there are no false notes (0 of 780, including weak peaks).
+For weak peaks (scenario 2) the background level is unbiased: median error −1.0 %, windows with error > 10 % for both baselines: 37 of 380;
+in scenarios 4 and 6 the note fires more often (96 and 95 % versus 94 and 93 %). The hint points to
+the best of the three baselines: drift, line (97 %); cut edge, background level (100 %); valley between comparable peaks, background
+level (98 %); slope of a large neighbor (convex rise beyond the limit), skim (95 %); small peak on a neighbor's tail, skim (91 %);
+broad set of peaks on tails and slopes (scenario 10): 76 %; peak higher than a tailing neighbor (scenario 11): 56 %;
+cut window on drift: 53 %. The tail skim is the standard
+exponential skim toward the background level; for a small peak high on a tail it underestimates the area (scenario 9: median −14 %,
+5 % of windows worse than −33 %), but there the background level overestimates it by ~80 % and the line underestimates it by ~70 %. The note only reports that the choice
+of baseline changes the area and proposes a likely baseline; the user decides: the baseline is not changed automatically, and the window does not
+move to "Need attention" because of it.
+Causes: tail, beyond the limit the signal falls toward the background; valley, the limit is in the valley next to a symmetric neighbor; rider, the neighbor has
+a long tail toward the window (d50/a50 > 1.25); rise, beyond the limit the signal does not return to the background (linear: line, convex:
+skim); negative, area ≤ 0 with the background level, with the hinted baseline or with the line (except for the "skim" hint).
+Height rules as in manual skim selection were tested and not adopted: "skim only a peak lower than the neighbor" (height above the skim lower than the height
+of the neighbor) in scenario 11 reduced correct hints from 178 to 103 of 309 (the skim is more accurate than the background level there: median 0.4 % versus +14 %),
+"neighbor 2–5 times higher" in scenario 9 from 268 of 290 to 260 of 290 (2 times) and 121 of 272 (5 times). The asymmetry threshold 1.25 is a compromise:
+1.4 is better in scenario 11 (199) but worse in scenario 9 (242 of 272), 1.1–1.15 are worse in scenarios 8 and 10.

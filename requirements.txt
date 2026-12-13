@@ -1,0 +1,3 @@
+# Only for the Python import tests and the example generator; building the page needs no packages.
+numpy>=1.26
+scipy>=1.11

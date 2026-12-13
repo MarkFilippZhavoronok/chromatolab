@@ -1,0 +1,67 @@
+AUTOMATIC SERIES DETECTION ON SYNTHETIC DATA · 2026-12-13 · 60 records per scenario
+"complete": all injections in windows, one per window, position number = injection number by schedule, no windows without an injection;
+"all in windows, interval imprecise": the same, but the grid interval differs from the true one by more than 1 % (the grid is fitted to parts
+of a record with a pause that is not a whole number of intervals); "partial": more than half of the injections in windows (e.g. one part of a record
+with a pause); "poor": less than half; "wrong interval": the interval is different and injections are not one per window.
+
+interval 30 s: complete 60 · window width 25–25 s
+interval 45 s: complete 60 · window width 30–30 s
+interval 60 s: complete 60 · window width 30–35 s
+interval 90 s: complete 60 · window width 35–35 s
+interval 120 s: complete 60 · window width 40–45 s
+interval 150 s: complete 60 · window width 45–45 s
+interval 180 s: complete 60 · window width 50–50 s
+interval 240 s: complete 60 · window width 55–60 s
+interval 300 s: complete 60 · window width 60–65 s
+interval 150 s, peak σ 4 s, tail 5 s: complete 60 · window width 45–50 s
+interval 150 s, peak σ 7 s, tail 5 s: complete 60 · window width 65–70 s
+interval 150 s, peak σ 10 s, tail 5 s: complete 60 · window width 85–90 s
+interval 60 s, injection scatter σ 0.5 s: complete 60 · window width 30–30 s
+interval 150 s, injection scatter σ 0.5 s: complete 60 · window width 35–40 s
+interval 60 s, injection scatter σ 2 s: complete 60 · window width 30–35 s
+interval 150 s, injection scatter σ 2 s: complete 60 · window width 35–40 s
+interval 60 s, injection scatter σ 3 s: complete 60 · window width 30–35 s
+interval 150 s, injection scatter σ 3 s: complete 60 · window width 35–45 s
+interval 60 s, injection scatter σ 4 s: complete 52, all in windows, interval imprecise 1, partial 7 · window width 30–50 s
+   example: interval 59.8, positions 19, in windows 19 of 20, number offset 1
+   example: interval 60.1, positions 19, in windows 19 of 20
+   example: interval 60.2, positions 19, in windows 19 of 20
+interval 150 s, injection scatter σ 4 s: complete 60 · window width 35–50 s
+interval 60 s, injection scatter σ 6 s: complete 30, all in windows, interval imprecise 4, partial 14, wrong interval 5, no series 7 · window width 30–55 s
+   example: interval 60.2, positions 19, in windows 19 of 20
+   example: interval 60.1, positions 18, in windows 18 of 20, number offset 2
+   example: interval 59.6, positions 18, in windows 18 of 20, number offset 2
+interval 150 s, injection scatter σ 6 s: complete 55, no series 5 · window width 35–135 s
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+interval 60 s, ~10 % of injections missing: complete 59, no series 1 · window width 30–35 s
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+interval 150 s, ~10 % of injections missing: complete 60 · window width 35–40 s
+interval 60 s, ~20 % of injections missing: complete 41, partial 1, no series 18 · window width 30–50 s
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+interval 150 s, ~20 % of injections missing: complete 42, no series 18 · window width 35–40 s
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+interval 60 s, 8 injections: complete 59, no series 1 · window width 30–35 s
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+interval 60 s, 10 injections: complete 60 · window width 30–35 s
+interval 60 s, 12 injections: complete 60 · window width 30–30 s
+interval 120 s, first injection at the start of the record (5 s): complete 60 · window width 35–40 s
+interval 120 s, record ends right after the last peak: complete 60 · window width 35–40 s
+all channels with two peaks per injection (the second 0.45 interval later, height ×0.5), interval 150 s: complete 60 · window width 35–40 s
+all channels with two peaks per injection (the second 0.45 interval later, height ×1), interval 150 s: complete 60 · window width 35–40 s
+all channels with two peaks per injection (the second 0.45 interval later, height ×2), interval 150 s: complete 60 · window width 35–40 s
+kinetics: on all channels the peak falls to 3 % or rises from zero, interval 120 s: complete 60 · window width 35–40 s
+pause of 3.25 intervals after the 10th injection (two parts), interval 60 s: complete 2, all in windows, interval imprecise 38, partial 20 · window width 30–55 s
+   example: interval 60.9, positions 23, in windows 20 of 20
+   example: interval 61.0, positions 23, in windows 20 of 20
+   example: interval 60.9, positions 23, in windows 20 of 20
+pauses of 6.5 intervals after the 7th and 14th (three parts), interval 60 s: no series 60
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+   example: ни в одном канале нет серии инъекций (нужно не меньше 8 пиков через равный шаг)
+pause of 2 intervals (one empty position) after the 10th, interval 150 s: complete 60 · window width 35–40 s
